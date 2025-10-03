@@ -1,0 +1,49 @@
+#container{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-top: 10px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 2rem;
+    padding: 10px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+button{
+    font-size: 1.5rem;
+    padding: 10px, 15px;
+    border-radius: 5px;
+    background-color: rgb(98, 88, 237);
+    cursor: pointer;
+    border: none;
+    color: rgb(6, 1, 1);
+    font-weight: bold;
+    transition: background-color 0.25s ease;
+}
+button:hover{
+    background-color: rgb(138, 128, 237);
+}
+button:active{
+    background-color: rgb(195, 190, 245);
+}
+input{
+    font-size: 2rem;
+    padding: 5px, 10px;
+    border-radius: 5px;
+    border: 2px solid rgb(1, 0, 5);
+    text-align: center;
+    width: 150px;
+
+}
+#result{
+    margin-top: 25px;
+    font-size: 2rem;
+    font-weight: bold;
+}   
+#diceImage img{
+    margin-top: 5px;
+    height: 150px;
+    width: 150px;
+    margin-right: 10px;
+}
